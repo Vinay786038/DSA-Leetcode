@@ -10,20 +10,27 @@ public:
         while(i<m&&j<n)
         {
             s+=word1[i];
-            i++;
             s+=word2[j];
+            i++;
             j++;
         }
         if(i==m)
         {
-            string s1=word2.substr(j,n-j);
-            s+=s1;
+            for(int a=j;a<n;a++)
+            {
+                s+=word2[a];
+            }
         }
-        if(j==n)
+        else if(j==n)
         {
-            string s1=word1.substr(i,m-i);
-            s+=s1;
+            for(int a=i;a<m;a++)
+            {
+                s+=word1[a];
+            }
         }
         return s;
+
+
+        
     }
 };
